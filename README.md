@@ -50,6 +50,7 @@ monitoring solution.
 - [FluentBit](https://github.com/fluent/fluent-bit) - A fast log processor and forwarder.
 - [Fluentd](https://github.com/fluent/fluentd) - A log collector and shipper.
 - [Grafana Loki](https://github.com/grafana/loki) - A log aggregation system designed to store and query logs from all your applications and infrastructure.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted website monitor with uptime and response-time history, TLS certificate and domain expiry checks.
 
 ## Containers
 - [Docker](https://www.docker.com/)
